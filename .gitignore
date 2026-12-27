@@ -1,0 +1,12 @@
+.runtime/
+*.sqlite
+*.sqlite-*
+*.log
+*.webm
+performance.json
+artifacts/
+node_modules/
+.env
+.env.*
+.DS_Store
+Thumbs.db
